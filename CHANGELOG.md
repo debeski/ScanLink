@@ -4,6 +4,7 @@ This file owns the release history for `ScanLink`.
 
 ## Unreleased
 
+- **MIT License**: ScanLink is released under the MIT License, like DjangoLux and Composer. `LICENSE` no longer describes the repository as closed. The packages in the installers keep their own licenses.
 - **Neutral Publisher And Address In The Installer**: `setup.iss` names ScanLink as the publisher and this repository as the address shown in Windows' list of installed apps. The app identity is unchanged, so upgrades work as before.
 - **Neutral Tracker And Docs**: `tracker.md`, `AGENTS.md`, `README.md` and `docs/` hold product facts only. `tests/test_private_names.py` checks every tracked file on a computer that has the list of private names, and is skipped elsewhere.
 

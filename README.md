@@ -120,3 +120,11 @@ Developer docs:
 ## 📜 Version History
 
 See [`CHANGELOG.md`](CHANGELOG.md) for the full release history.
+
+---
+
+## ⚖️ License
+
+ScanLink is released under the [MIT License](LICENSE). The packages inside the installers keep
+their own licenses. Two of them ask for more than a notice: `pytwain` is under the GNU GPL version 2 and `pystray`
+under the GNU LGPL version 3.
