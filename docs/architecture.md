@@ -228,10 +228,9 @@ Automatic hourly retries do not repeatedly open dialogs.
 installation and use do not require it. The installer launches the normal app,
 which performs the same setup for installed and portable builds. Uninstall
 keeps the encrypted identity so a reinstall can reuse it. The generated certificate has server-only usage and no certificate-signing
-permission. Nothing is sent to the application VM.
+permission. Nothing is sent to the web application's server.
 
-The paired DjangoLux patch is 1.15.1b1; the REST API remains compatible with older
-clients. Browser local-network permission, CSP and an insecure application
+The REST API remains compatible with older clients. Browser local-network permission, CSP and an insecure application
 origin are separate from ScanLink certificate provisioning.
 
 ## Single Instance and Protocol Handling
@@ -275,20 +274,3 @@ then its bytes are freed and the job's metadata stays until the job TTL, so
 later downloads report `410` while that metadata exists. `HEAD` does not count
 as a download. Job and result lifetimes run on `time.monotonic()`; the
 wall-clock stamps in job snapshots are for display only.
-
-## 0.8.0b1 release acceptance
-
-The published x64/x86 installers passed Windows CI and release gates, including
-the native certificate consent prompt, 120 normally verified HTTPS requests per
-architecture and identity reuse after restart. Published installer digests were
-checked through the development project's authenticated distribution endpoints.
-The real worker also passed file-field/PDF-editor compatibility with published
-DjangoLux 1.15.1b1. Scanner hardware was simulated for local job tests; physical
-TWAIN and native browser/enterprise-policy acceptance remain separate checks.
-
-The paired published DjangoLux 1.15.1b2 acceptance passed on 2026-10-26:
-Composer upgrade with full backup, 694 package hashes in web/Celery, published
-client/templates, 300 health checks, 30 scans, 20-way contention, PDF save/download
-and Arabic lost-response guidance with one accepted scan POST. Both installer
-distribution hashes matched. The helper was stopped; physical scanner acceptance
-remains outstanding.

@@ -8,7 +8,7 @@
 #define VersionFileHandle FileOpen("VERSION")
 #define MyAppVersion Trim(FileRead(VersionFileHandle))
 #expr FileClose(VersionFileHandle)
-#define MyAppPublisher "Institute Document Management System"
+#define MyAppPublisher "ScanLink"
 #ifndef MyAppArch
 #define MyAppArch "x86"
 #endif
@@ -17,7 +17,7 @@
 #endif
 #define MyBuildExeName "ScanLink_" + MyAppVersion + "_" + MyAppArch + ".exe"
 #define MyAppExeName "ScanLink.exe"
-#define MyAppURL "https://github.com/DEVGREIDC/scanlink"
+#define MyAppURL "https://github.com/debeski/ScanLink"
 
 [Setup]
 ; NOTE: The value of AppId uniquely identifies this application.

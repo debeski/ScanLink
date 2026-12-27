@@ -2,6 +2,11 @@
 
 This file owns the release history for `ScanLink`.
 
+## Unreleased
+
+- **Neutral Publisher And Address In The Installer**: `setup.iss` names ScanLink as the publisher and this repository as the address shown in Windows' list of installed apps. The app identity is unchanged, so upgrades work as before.
+- **Neutral Tracker And Docs**: `tracker.md`, `AGENTS.md`, `README.md` and `docs/` hold product facts only. `tests/test_private_names.py` checks every tracked file on a computer that has the list of private names, and is skipped elsewhere.
+
 ## v0.8.1
 
 - **Stable 0.8.1 For DjangoLux 1.17.0 (security)**: Promote the published and accepted 0.8.1b2, which includes 0.8.1b1. Scan callbacks are delivered to linked websites only, and only to public HTTPS targets: the host is checked again at delivery with no second lookup, no proxy is used and ScanLink's own endpoints refuse delivery requests (R2-010). Widening a linked list asks again, approval windows are rationed and show every site in full, callbacks and requests are bounded in time and number, and the scan result handling is hardened. No changes from the beta.

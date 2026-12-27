@@ -4,8 +4,22 @@ ScanLink is the Windows workstation helper (tray app, TWAIN via `pytwain`, local
 HTTPS server) that DjangoLux pages call through `window.DluxScan.scan()` in
 `scan_button.js` — the file card and the PDF editor's Scan button.
 
-Project state, tasks and known bugs: see `tracker.md`. These rules are
-self-contained so a fresh clone, a cloud session or Codex can read them.
+@../AGENTS.private.md
+
+That import is a local file outside the repo, so a fresh clone or a cloud session cannot
+read it. It holds what must not be public. The rules below are therefore self-contained:
+keep them that way.
+
+Project state, tasks and known bugs: see `tracker.md`.
+
+## This repository is public
+
+This file, `tracker.md`, the docs, the changelog, comments, tests, commit messages, pull
+requests and release texts are read by anyone. Never name a private or government project, an
+organization, a customer, a person or a server there, and never a login or a path of a
+computer; write "a project" or "a website". Private and personal things belong in
+`../AGENTS.private.md`, beside the checkouts and outside Git. `tests/test_private_names.py`
+checks every tracked file where the list of names is present.
 
 ## Branches
 

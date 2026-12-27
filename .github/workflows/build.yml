@@ -20,9 +20,8 @@ jobs:
           SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
           SONAR_HOST_URL: ${{ secrets.SONAR_HOST_URL }}
         with:
-          # This dynamically grabs the repo name (e.g., YourOrg/YourRepo)
           args: >
-            -Dsonar.projectKey=DEVGREIDC_${{ github.event.repository.name }}
+            -Dsonar.projectKey=${{ vars.SONAR_PROJECT_KEY }}
             -Dsonar.sources=.
             -Dsonar.exclusions=**/migrations/**,venv/**,node_modules/**
       # If you wish to fail your job when the Quality Gate is red, uncomment the

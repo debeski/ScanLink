@@ -81,7 +81,7 @@ manages this computer and setup stays blocked, contact your support team.
    - To change scanners later, right-click the tray icon → **Clear Default Scanner**.
 5. **Status Updates:**
    - Poll the job status endpoint or use `static/scanlink.js` for status tracking.
-   - Microsys already ships the shared ScanLink helper.
+   - DjangoLux already ships the shared ScanLink helper.
 
 ---
 
