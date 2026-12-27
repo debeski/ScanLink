@@ -81,7 +81,7 @@ manages this computer and setup stays blocked, contact your support team.
    - To change scanners later, right-click the tray icon → **Clear Default Scanner**.
 5. **Status Updates:**
    - Poll the job status endpoint or use `static/scanlink.js` for status tracking.
-   - Microsys already ships the shared ScanLink helper.
+   - DjangoLux already ships the shared ScanLink helper.
 
 ---
 
@@ -120,3 +120,11 @@ Developer docs:
 ## 📜 Version History
 
 See [`CHANGELOG.md`](CHANGELOG.md) for the full release history.
+
+---
+
+## ⚖️ License
+
+ScanLink is released under the [MIT License](LICENSE). The packages inside the installers keep
+their own licenses. Two of them ask for more than a notice: `pytwain` is under the GNU GPL version 2 and `pystray`
+under the GNU LGPL version 3.

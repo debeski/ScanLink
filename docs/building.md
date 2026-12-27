@@ -213,7 +213,7 @@ A beta tag such as `v0.7.5b1` must match VERSION and the changelog section.
 The release workflow publishes both architecture installers as a GitHub
 prerelease and leaves the stable latest release unchanged. Run the Windows
 unit/build/installed-app gates through the PR before tagging; publication also
-runs those gates. Paired DjangoLux 1.15.1b1 accepts these version identifiers.
+runs those gates.
 
 The installed-app smoke test approves only the Windows Yes prompt owned by the
 installed ScanLink executable and naming `ScanLink localhost`. It does not

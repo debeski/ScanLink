@@ -249,7 +249,7 @@ def main():
     print("Next steps:")
     print("1. Compile setup.iss with Inno Setup or update it for the new x86/x64 executable names")
     print("2. Run the installer on a Windows machine")
-    print("3. Use the installed static/scanlink.js client or the shared Microsys helper in your Django project")
+    print("3. Use the installed static/scanlink.js client or the shared DjangoLux helper in your Django project")
 
 
 if __name__ == "__main__":
